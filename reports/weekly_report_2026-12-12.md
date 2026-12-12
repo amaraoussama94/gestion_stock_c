@@ -1,4 +1,4 @@
-#  Weekly Report - 2026-11-13
+#  Weekly Report - 2026-12-12
 
 ## Test Results
 make[1]: Entering directory '/home/runner/work/gestion_stock_c/gestion_stock_c'
@@ -58,21 +58,21 @@ make[1]: Leaving directory '/home/runner/work/gestion_stock_c/gestion_stock_c'
 ##  Valgrind
 make[1]: Entering directory '/home/runner/work/gestion_stock_c/gestion_stock_c'
 valgrind --leak-check=full --error-exitcode=1 ./build/test_database
-==3671== Memcheck, a memory error detector
-==3671== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
-==3671== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
-==3671== Command: ./build/test_database
-==3671== 
+==3836== Memcheck, a memory error detector
+==3836== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==3836== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==3836== Command: ./build/test_database
+==3836== 
  Tous les tests ont réussi.
-==3671== 
-==3671== HEAP SUMMARY:
-==3671==     in use at exit: 0 bytes in 0 blocks
-==3671==   total heap usage: 228 allocs, 228 frees, 121,824 bytes allocated
-==3671== 
-==3671== All heap blocks were freed -- no leaks are possible
-==3671== 
-==3671== For lists of detected and suppressed errors, rerun with: -s
-==3671== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==3836== 
+==3836== HEAP SUMMARY:
+==3836==     in use at exit: 0 bytes in 0 blocks
+==3836==   total heap usage: 228 allocs, 228 frees, 121,824 bytes allocated
+==3836== 
+==3836== All heap blocks were freed -- no leaks are possible
+==3836== 
+==3836== For lists of detected and suppressed errors, rerun with: -s
+==3836== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
 make[1]: Leaving directory '/home/runner/work/gestion_stock_c/gestion_stock_c'
 make[1]: Entering directory '/home/runner/work/gestion_stock_c/gestion_stock_c'
 cc -Wall -Wextra -g -IInc -MMD -o build/test_integration test/test_integration.c sqlite-lib/sqlite3.c Src/database.c Src/produit.c Src/style.c Src/utils.c Src/utils_input.c
@@ -136,7 +136,7 @@ make[1]: Leaving directory '/home/runner/work/gestion_stock_c/gestion_stock_c'
 ##  Static Analysis (cppcheck)
 # 🐞 Weekly Bug Report
 
-📅 _Last updated: 2026-11-13_
+📅 _Last updated: 2026-12-12_
 
 ## 📊 Summary
 
